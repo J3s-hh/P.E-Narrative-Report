@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My P.E. Narrative Report</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+            animation: fadeInDown 0.8s ease;
+        }
+
+        header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+            line-height: 1.3;
+        }
+
+        header p {
+            font-size: 1em;
+            opacity: 0.9;
+        }
+
+        .section {
+            background: white;
+            border-radius: 20px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            animation: fadeInUp 0.8s ease;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .section-icon {
+            font-size: 2.5em;
+            margin-right: 15px;
+        }
+
+        .section-title {
+            font-size: 1.8em;
+            color: #f5576c;
+            font-weight: bold;
+        }
+
+        .section-description {
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .photo-gallery {
+            position: relative;
+            width: 100%;
+            height: 400px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .photo-slide {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 0.8s ease;
+        }
+
+        .photo-slide.active {
+            opacity: 1;
+        }
+
+        .photo-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .gallery-controls {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 15px;
+            gap: 15px;
+        }
+
+        .gallery-btn {
+            background: #f5576c;
+            color: white;
+            border: none;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 10px rgba(245, 87, 108, 0.3);
+        }
+
+        .gallery-btn:active {
+            transform: scale(0.95);
+        }
+
+        .gallery-dots {
+            display: flex;
+            gap: 8px;
+        }
+
+        .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #ddd;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .dot.active {
+            background: #f5576c;
+            width: 25px;
+            border-radius: 5px;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 1.6em;
+            }
+            
+            .section {
+                padding: 20px;
+            }
+            
+            .photo-gallery {
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>My Experience Before, During, and After the Mass Demonstration and Intramurals</h1>
+            <p>A Narrative Report</p>
+        </header>
+
+        <!-- Before Section -->
+        <div class="section">
+            <div class="section-header">
+                <div class="section-icon">📝</div>
+                <h2 class="section-title">Before</h2>
+            </div>
+            <p class="section-description">
+                Before the Mass Demonstration and Intramurals, I was actually excused for one whole month because of school events and competitions. During that time, I saw my classmates in Grade 11 preparing really hard for the intramurals, especially for the mass demonstration. At first, I thought I wouldn't be joining since I was excused, and I even planned to tell Sir Elejhon about it.
+                <br><br>
+                Every day, I watched the MORMS students practice the Green Team (Grade 7), the Gladiators (Grade 10), and of course, our team, the Pink Persians (Grade 11). I was also surprised to see an extra team, the Gray Team, and later found out they were the ALS students.
+                <br><br>
+                As days passed, the Pink Persians got more and more tired from their nonstop practice, while I was also tired from my other events. Sometimes, I visited my classmates just to check their practice, and they were shocked to see me. Some even joked and said, "Sana all!" because I didn't have to join. My friend and I even made a funny plan on how to avoid dancing in the mass demo since he was also excused for a month.
+                <br><br>
+                But surprisingly, I caught myself making my own pom-poms even though I wasn't part of the performance. I started thinking twice, and the day before the intramurals, I decided to learn the dance. I practiced the dance video nonstop for the whole day.
+            </p>
+            <div class="photo-gallery" id="before-gallery">
+                <div class="photo-slide active"><img src="image/before.jpg" alt="Before 1"></div>
+            </div>
+        </div>
+
+        <!-- During Section -->
+        <div class="section">
+            <div class="section-header">
+                <div class="section-icon">🎉</div>
+                <h2 class="section-title">During</h2>
+            </div>
+            <p class="section-description">
+                When the day of the intramurals came, I was really nervous because I only had one day of practice. But I still joined! I also found out that those who performed in the mass demonstration were excused from the periodic test, so I said to myself, "Let's dance, wohhh!"
+                <br><br>
+                During the performance, I was proud because even though I didn't know all the steps perfectly, I managed to dance by copying the students in front of me. It was so fun seeing everyone dance together, and I didn't regret joining at all. Our team, the Pink Persians, ended up being in the Top 3, and I felt really happy about it.
+            </p>
+            <div class="photo-gallery" id="during-gallery">
+                <div class="photo-slide active"><img src="image/during.jpg" alt="During 1"></div>
+            </div>
+        </div>
+
+        <!-- After Section -->
+        <div class="section">
+            <div class="section-header">
+                <div class="section-icon">✨</div>
+                <h2 class="section-title">After</h2>
+            </div>
+            <p class="section-description">
+                After the intramurals, I felt proud of myself for joining despite having very little time to prepare. I realized that it's better to participate and have fun with my classmates than to just watch from the side. I learned that teamwork and effort really matter, and that trying something new can be enjoyable, even if it feels scary at first.
+                <br><br>
+                Plus, after everything, I got another month of being excused again haha! But overall, it was a fun and unforgettable experience that made me feel more connected to my classmates and proud to be a Pink Persian.
+            </p>
+            <div class="photo-gallery" id="after-gallery">
+                <div class="photo-slide active"><img src="image/after.jpg" alt="After 1"></div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer style="text-align: center; color: white; padding: 30px 20px; margin-top: 20px; animation: fadeInUp 1s ease;">
+            <p style="font-size: 1em; opacity: 0.9; margin-bottom: 8px;">Physical Education</p>
+            <p style="font-size: 1.3em; font-weight: 600; text-shadow: 2px 2px 4px rgba(0,0,0,0.2);">Elejhon Bulalaque</p>
+        </footer>
+    </div>
+
+    <script>
+        // Touch swipe support for mobile
+        ['before', 'during', 'after'].forEach(section => {
+            const gallery = document.getElementById(`${section}-gallery`);
+            if (gallery) {
+                let touchStartX = 0;
+                let touchEndX = 0;
+
+                gallery.addEventListener('touchstart', e => {
+                    touchStartX = e.changedTouches[0].screenX;
+                });
+
+                gallery.addEventListener('touchend', e => {
+                    touchEndX = e.changedTouches[0].screenX;
+                    // Swipe functionality for future multiple images
+                });
+            }
+        });
+    </script>
+</body>
+</html>
